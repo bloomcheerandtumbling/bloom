@@ -103,8 +103,8 @@
 </head><body>
   <dialog class="holiday-notice" id="holidayNotice" aria-labelledby="holidayNoticeTitle" aria-describedby="holidayNoticeMessage">
     <p class="holiday-label">Holiday announcement</p>
-    <h2 id="holidayNoticeTitle">Classes canceled Monday, December 7</h2>
-    <p id="holidayNoticeMessage">We are canceling all classes on Monday, December 7, because many of our Bloom Cheer &amp; Tumbling members will be attending the Christmas Parade. Enjoy the parade!</p>
+    <h2 id="holidayNoticeTitle">Closed for the holidays</h2>
+    <p id="holidayNoticeMessage">We are closed December 23rd through January 3rd.</p>
     <form method="dialog"><button class="button button-primary" autofocus>Close</button></form>
   </dialog>
   <header>
@@ -283,7 +283,7 @@
   <script>
     // Hide the announcement at midnight Central Time at the end of December 7.
     const holidayNotice = document.getElementById('holidayNotice');
-    const holidayNoticeRemaining = Date.parse('2026-12-08T06:00:00Z') - Date.now();
+    const holidayNoticeRemaining = Date.parse('2027-01-04T06:00:00Z') - Date.now();
     if (holidayNoticeRemaining > 0) {
       holidayNotice.showModal();
       setTimeout(() => holidayNotice.close(), holidayNoticeRemaining);
